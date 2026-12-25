@@ -1,6 +1,6 @@
 # Code Rain
 
-A lightweight, customizable terminal animation written entirely in Bash. Code
+A lightweight, customizable terminal animation written entirely in Bash, made with AI assistance. Code
 Rain continuously displays real source code in bright green on a black
 background, either as smoothly scrolling lines or as simulated typing.
 It was designed for Linux users who want a clean, full-screen coding display
