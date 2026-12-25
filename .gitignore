@@ -1,0 +1,21 @@
+# Local editor and system files
+*~
+*.swp
+*.swo
+.DS_Store
+.idea/
+.vscode/
+
+# Generated files, archives, and local output
+*.zip
+*.tar.gz
+*.o
+*.out
+code-samples.txt
+__pycache__/
+
+# Local credentials and settings
+.env
+.env.*
+*.pem
+*.key
